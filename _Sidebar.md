@@ -1,3 +1,5 @@
+## Russian Version (Русская версия)
+
 ### [Главная](https://github.com/uzyovoys/aggregate/wiki)
 
 ### [Модули](https://github.com/uzyovoys/aggregate/wiki/%D0%9C%D0%BE%D0%B4%D1%83%D0%BB%D0%B8)
@@ -60,3 +62,68 @@
 ***
 
 #### [Список изменений](https://github.com/uzyovoys/aggregate/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B9)
+
+## English Version
+
+### Main page
+
+### Modules
+* List of available modules
+
+***
+
+### User guide
+
+* Where to get
+
+* How to install
+
+* How to use
+
+* Setting up
+
+***
+
+### Developer guide
+
+#### Aggregate architecture
+
+#### Events list
+
+#### Command line
+
+***
+
+#### How to create a module
+
+* Java
+* Javascript
+* Typescript
+* Groovy
+* Ruby
+
+#### Functional modules
+
+* Query grammar
+
+* Pattern syntax
+
+* Dynamic patterns
+
+* Standard patterns
+
+#### Activation modules
+
+#### Speech recognition modules
+
+#### Text-to-speech modules
+
+***
+
+#### IDEs
+* Developing in Eclipse
+* Developing in IntelliJ IDEA
+
+***
+
+#### Change log
