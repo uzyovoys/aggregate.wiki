@@ -65,14 +65,14 @@
 
 ## English Version
 
-### Main page
+### Main Page
 
 ### Modules
 * List of available modules
 
 ***
 
-### User guide
+### User Guide
 
 * Where to get
 
@@ -84,17 +84,17 @@
 
 ***
 
-### Developer guide
+### Developer Guide
 
-#### Aggregate architecture
+#### Aggregate Architecture
 
-#### Events list
+#### Events List
 
-#### Command line
+#### Command Line
 
 ***
 
-#### How to create a module
+#### How to Create a Module
 
 * Java
 * Javascript
@@ -102,7 +102,7 @@
 * Groovy
 * Ruby
 
-#### Functional modules
+#### Functional Modules
 
 * Query grammar
 
@@ -112,11 +112,11 @@
 
 * Standard patterns
 
-#### Activation modules
+#### Activation Modules
 
-#### Speech recognition modules
+#### Speech Recognition Modules
 
-#### Text-to-speech modules
+#### Text-to-Speech Modules
 
 ***
 
@@ -126,4 +126,4 @@
 
 ***
 
-#### Change log
+#### Change Log
